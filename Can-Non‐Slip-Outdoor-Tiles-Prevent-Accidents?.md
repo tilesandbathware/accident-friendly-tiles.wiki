@@ -1,3 +1,4 @@
+![Non-slip outdoor tiles](https://i2.paste.pics/36e46898c145b99ebb914cff4d8c15e2.png?trs=eddb6b462367aa2eb85dea102b7c590838790bba12789d5dc7b5f1045f5ce9bf)
 Non-slip outdoor tiles are a great way to prevent accidents on your patio, deck, or other outdoor living space. They can help to keep you and your guests safe from slips and falls, especially when the ground is wet or icy.
 ## How do non-slip outdoor tiles work?
 Non-slip outdoor tiles have a textured surface that creates friction, which prevents you from slipping. The texture can be created in a variety of ways, such as:
@@ -6,7 +7,7 @@ Non-slip outdoor tiles have a textured surface that creates friction, which prev
 * **Knurls:** Knurls are small bumps that are raised above the surface of the tile. They are very effective at preventing slips, but they can also be uncomfortable to walk on.
 
 ## What are the benefits of using non-slip outdoor tiles?
-There are many benefits to using non-slip outdoor tiles, including:
+There are many benefits to using [non slip outdoor tiles](https://goo.gl/maps/LuUvTReCfRNeHjAXA), including:
 * **Prevention of slips and falls:** Non-slip outdoor tiles can help to prevent slips and falls, which can be a major safety hazard. This is especially important for people who are elderly or have mobility problems.
 * **Increased safety for children:** Children are more likely to slip and fall than adults, so it is important to make sure that their outdoor play areas are safe. Non-slip outdoor tiles can help to reduce the risk of accidents.
 * **Improved traction:** Non-slip outdoor tiles can provide better traction than smooth tiles, which can make it easier to walk on wet or icy surfaces. This can be a big advantage if you live in a climate with a lot of rain or snow.
@@ -33,3 +34,5 @@ Non-slip outdoor tiles are a great way to prevent accidents on your patio, deck,
 https://initialtilesandbathware.com.au/
 
 61 (02) 9623 0000
+
+![Initial tiles & Bathware Google Business Profile](https://i2.paste.pics/d5e2ccfce66ac876f9bea7343ed15c63.png?trs=eddb6b462367aa2eb85dea102b7c590838790bba12789d5dc7b5f1045f5ce9bf)
